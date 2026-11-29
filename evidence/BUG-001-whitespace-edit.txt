@@ -1,0 +1,136 @@
+Browser tab: 1, Title: "Комплекс программ «СТЕК»", URL: "https://demo.app.stack-it.ru/fl/accounts?openModal=5701&openModalIsFolder=true".
+1 AXWebArea Комплекс программ «СТЕК», URL: demo.app.stack-it.ru/fl/accounts?openModal=5701&openModalIsFolder=true
+	2 container app
+		3 container
+			4 list Главное меню
+				5 container
+			6 container
+				7 button Быстрый поиск лицевого счета
+				8 button Быстрый ввод показаний ИПУ по ЛС
+				9 button Уведомления
+				10 button
+				11 container
+					12 button prev month
+					13 text  ноябрь`26
+					14 button next month
+					15 text  июль`26
+				16 pop up button
+			17 container
+				18 container
+					19 button (disabled) Перейти выше по иерархии
+					98 button Добавить запись
+					21 text Адреса проживающих
+					99 button
+					30 button Установить фильтр
+					100 button (disabled) Сбросить фильтр
+				31 table
+					32 row
+						33 cell
+							34 container
+								35 checkbox (settable, integer) Value: 0, ID: VInput247
+						36 cell
+							37 text Лицевой счет
+						38 cell
+							39 text Адрес
+						40 cell
+							41 text ФИО
+						42 cell
+							43 text Примечание
+						44 cell
+							45 text Блокировка
+						46 cell
+							47 text Дата закрытия
+						48 cell
+							49 text ГУИД
+						50 cell
+							51 pop up button
+					52 row 13
+						53 cell
+							54 container
+								55 checkbox (settable, integer) Description: select row, Value: 0, ID: VInput306
+						56 cell
+							57 text ЖКХ
+						58 cell
+							59 button
+					60 row 4860
+						61 cell
+							62 container
+								63 checkbox (settable, integer) Description: select row, Value: 0, ID: VInput313
+						64 cell
+							65 text Энерго
+						66 cell
+							67 button
+					68 row 4861
+						69 cell
+							70 container
+								71 checkbox (settable, integer) Description: select row, Value: 0, ID: VInput320
+						72 cell
+							73 text РСО
+						74 cell
+							75 button
+					76 row 5163
+						77 cell
+							78 container
+								79 checkbox (settable, integer) Description: select row, Value: 0, ID: VInput327
+						80 cell
+							81 text ТКО
+						82 cell
+							83 button
+					101 row 5701
+						102 cell
+							103 container
+								104 checkbox (settable, integer) Description: select row, Value: 0, ID: VInput750
+						105 cell
+							106 button
+				92 container
+					93 text на странице:
+					94 pop up button 100
+						95 container
+							96 text 100
+							97 text field VInput292
+		107 container
+			108 container
+				109 button close
+				110 text Район (редактирование)
+			111 container
+				112 container
+					113 text Название района*
+					114 text field (settable) Название района*, Value:    , ID: VInput786
+				115 container
+					116 text Номер в списке*
+					117 text field (settable) Номер в списке*, Value: 5, ID: VInput789
+				118 container
+					119 container
+						120 button Добавить запись
+						121 text Параметры
+						122 button Поиск
+						123 button История
+					124 table
+						125 row
+							126 cell
+								127 container
+									128 checkbox (settable, integer) Value: 0, ID: VInput813
+							129 cell
+								130 text Параметр
+							131 cell
+								132 text Значение
+							133 cell
+								134 text Дата начала
+							135 cell
+								136 text Дата окончания
+							137 cell
+								138 pop up button
+						139 row
+							140 cell
+								141 text Отсутствуют данные
+					142 text на странице:
+					143 pop up button 100
+						144 container
+							145 text 100
+							146 text field VInput838
+			147 button (disabled) Сохранить
+				148 text Сохранить
+			149 button Отмена
+				150 text Отмена
+
+The focused UI element is 114 text field (settable) Название района*, Value:    , ID: VInput786

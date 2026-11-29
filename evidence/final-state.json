@@ -1,0 +1,29 @@
+{
+  "verifiedAt": "2026-11-26T13:45:56.329Z",
+  "timezone": "Europe/Moscow",
+  "browser": "158.0.4370.33",
+  "applicationVersion": "26.2.0/26.02.261120",
+  "rows": [
+    {
+      "id": "5733",
+      "name": "ул. Окружная"
+    },
+    {
+      "id": "13",
+      "name": "ЖКХ"
+    },
+    {
+      "id": "4860",
+      "name": "Энерго"
+    },
+    {
+      "id": "4861",
+      "name": "РСО"
+    },
+    {
+      "id": "5163",
+      "name": "ТКО"
+    }
+  ],
+  "testRecordsRemaining": 0
+}
